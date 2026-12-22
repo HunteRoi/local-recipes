@@ -1,5 +1,76 @@
 [
   {
+    "imageURL": "cheese_naans.jpg",
+    "author": {
+      "name": "Julien Mathieu",
+      "socialMedia": {
+        "username": "julien42mth",
+        "profilePictureURL": "julien42mth.jpg",
+        "profileURL": "https://www.instagram.com/julien42mth/"
+      }
+    },
+    "name": "Cheese Naans / Chicken Buns",
+    "totalDuration": 30,
+    "cookingDuration": 15,
+    "serving": {
+      "value": 4,
+      "unit": "parts"
+    },
+    "stars": 5,
+    "ingredients": [
+      {
+        "name":"pâte(s) feuilletée(s)",
+        "value": 2
+      },
+      {
+        "name": "vache kiri",
+        "value": 1,
+        "unit": "camembert(s)"
+      },
+      {
+        "name": "curry"
+      },
+      {
+        "name": "ail"
+      },
+      {
+        "name": "sel"
+      },
+      {
+        "name": "poivre"
+      },
+      {
+        "name":"fromage râpé",
+        "value": 500,
+        "unit": "g"
+      },
+      {
+        "name": "poulet",
+        "value": 500,
+        "unit": "g"
+      },
+      {
+        "name":"crème entière",
+        "value": 400,
+        "unit": "ml"
+      }
+    ],
+    "steps": [
+      "Couper le poulet en cubes fins.",
+      "Couper le poulet en cubes fins.",
+      "Faire revenir le poulet dans une poêle avec un peu d'huile et les épices jusqu'à ce qu'il soit doré.",
+      "Ajouter la crème et du fromage râpé.",
+      "Mélanger jusqu'à obtention d'une sauce onctueuse.",
+      "Étaler une pâte feuilletée sur le plan de travail, et la beurrer avec la vache kiri.",
+      "Étaler la seconde pâte feuilletée par dessus la première.",
+      "Découper des rectangles dans la pâte feuilletée.",
+      "Déposer une partie de poulet au curry sur un peu de fromage râté dans chaque rectangle de pâte.",
+      "Refermer les bords et aplatir délicatement la pâte.",
+      "Cuire à la poêle 3 minutes de chaque côté jusqu'à ce que la pâte soit colorée.",
+      "Bonus: badigeonner un mélange de beurre et de persil par dessus chaque naan/bun."
+    ]
+  },
+  {
     "imageURL": "flan_mamy.jpg",
     "author": {
       "name": "Ma Mamy",
@@ -46,7 +117,6 @@
       "Pour vérifier la cuisson, il suffit de piquer un couteau dedans. S'il ressort propre (sec), c'est que le flan est cuit."
     ]
   },
-
   {
     "imageURL": "pates-poulet-curry.jpg",
     "author": {
@@ -156,7 +226,6 @@
       "Laisser refroidir puis mettre du sucre et le brûler avec un petit chalumeau de cuisine."
     ]
   },
-
   {
     "imageURL": "quesadillas-maison.jpg",
     "author": {
@@ -216,7 +285,6 @@
       "Enfourner à 190°C jusqu'à ce que le wrap supérieur semble bien croustillant."
     ]
   },
-
   {
     "imageURL": "ratatouille.png",
     "author": {
@@ -294,7 +362,6 @@
       "Laisser mijoter en vérifiant toutes les 15-20 minutes jusqu'à épaississement de l'eau et obtention d'une belle sauce."
     ]
   },
-
   {
     "imageURL": "cookies-trois-chocolats.jpg",
     "author": {
@@ -377,7 +444,6 @@
       "Au terme de la cuisson, les laisser poser deux minutes avant de les décoller de la plaque à l'aide du spatule plate. Laisser refroidir."
     ]
   },
-
   {
     "imageURL": "cookies-sables.jpg",
     "author": {
@@ -437,7 +503,6 @@
       "Enfourner la plaque pendant un quart d'heure."
     ]
   },
-
   {
     "imageURL": "porc-caramel-chinois.jpg",
     "author": {
